@@ -47,8 +47,8 @@ redirect_from:
   </article>
   <article class="home-fact">
     <span>Research outputs</span>
-    <strong>2 journal papers + 2 preprints</strong>
-    <p>Memristor devices · PCSEL inverse design</p>
+    <strong>2 journal papers + 1 conference paper</strong>
+    <p>SIGKDD 2027 accepted · 1 preprint</p>
   </article>
   <article class="home-fact">
     <span>Patent application</span>
@@ -101,7 +101,7 @@ redirect_from:
 
 <div class="home-output-list">
   <article class="home-output">
-    <span>2026 · arXiv preprint · Co-first author</span>
+    <span>SIGKDD 2027 · Accepted · Co-first author</span>
     <h2><a href="https://arxiv.org/abs/2607.23469">When Every Simulation Counts</a></h2>
     <p>Matched evaluation of value-based RL methods under an 83-call FDTD budget.</p>
   </article>

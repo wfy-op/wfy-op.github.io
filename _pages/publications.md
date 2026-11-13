@@ -11,14 +11,14 @@ author_profile: false
 
 {% include base_path %}
 
-<p class="page-intro">Two PCSEL preprints and two journal articles from my work on photonics and memristor-based computing. The arXiv papers below are preprints; their results are numerical.</p>
+<p class="page-intro">Two journal articles, one paper accepted to SIGKDD 2027, and one preprint from my work on photonics and memristor-based computing. The PCSEL studies report numerical results.</p>
 
 <section class="research-section" markdown="1">
-## PCSEL Preprints
+## Conference Papers
 
 <div class="publication-card-grid">
-  <article class="publication-card publication-card--preprint">
-    <span class="publication-card__venue">arXiv:2607.23469 · July 2026</span>
+  <article class="publication-card">
+    <span class="publication-card__venue">SIGKDD 2027 · Accepted</span>
     <h3>When Every Simulation Counts: Value-Based Reinforcement Learning for Accelerated Photonics Inverse Design</h3>
     <p class="publication-card__authors">Longying Wen*, <strong>Feiyang Wu*</strong>, Jinglin Yu*, Chongxian Yuan, Renjie Li, and Zhaoyu Zhang</p>
     <p><strong>Authorship:</strong> Co-first author; Longying Wen, Feiyang Wu, and Jinglin Yu contributed equally.</p>
@@ -30,11 +30,17 @@ author_profile: false
     <details class="publication-detail">
       <summary>Result and evidence boundary</summary>
       <p><strong>Result:</strong> Dueling DQN was the only tested variant to improve all four seeds. Relative to the first evaluated designs, its selected structures increased mean Q from 2.18 × 10<sup>5</sup> to 5.63 × 10<sup>6</sup>, reduced wavelength error by 64%, and increased upward power by 47%.</p>
-      <p><strong>Evidence boundary:</strong> arXiv v1 preprint based on numerical FDTD experiments; the optimized PCSELs have not yet been fabricated or optically characterized.</p>
+      <p><strong>Evidence boundary:</strong> The results shown here are from the arXiv version and numerical FDTD experiments; the optimized PCSELs have not yet been fabricated or optically characterized.</p>
     </details>
     <p><a class="btn" href="https://arxiv.org/abs/2607.23469">arXiv</a> <a class="btn" href="https://arxiv.org/pdf/2607.23469">PDF</a> <a class="btn" href="https://github.com/Longying-Wen/PCSEL-RL">Code</a></p>
   </article>
+</div>
+</section>
 
+<section class="research-section" markdown="1">
+## Preprints
+
+<div class="publication-card-grid">
   <article class="publication-card publication-card--preprint">
     <span class="publication-card__venue">arXiv:2607.21772 · July 2026</span>
     <h3>Reliability-Aware Bayesian Optimization of 1310 nm PCSELs with FDTD Verification</h3>

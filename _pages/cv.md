@@ -12,7 +12,7 @@ redirect_from:
 <div class="cv-downloads" aria-label="Download curriculum vitae">
   <a class="btn btn--primary" href="{{ '/files/Feiyang-Wu-CV-EN.pdf' | relative_url }}" download>English CV (PDF)</a>
   <a class="btn" href="{{ '/files/Feiyang-Wu-CV-ZH.pdf' | relative_url }}" download lang="zh">中文简历（PDF）</a>
-  <span class="content-updated">Updated October 2026 · 2 pages each</span>
+  <span class="content-updated">Updated November 2026 · 2 pages each</span>
 </div>
 
 ## Current Position
@@ -35,7 +35,7 @@ I joined the group as a research assistant in August 2025 and began my doctoral 
 
 - Build GaAs PCSEL models in COMSOL and Lumerical FDTD; analyze band structures, cavity modes, and geometry and epitaxial parameter sweeps.
 - Develop Python coupled-wave calculations and examine mode identity, numerical convergence, and agreement with independent implementations. Organize COMSOL–CWT batch results with consistent parameters, units, diagnostics, and source indexes.
-- Connect solvers through Python/Java APIs and record simulation-to-report workflows. Study reinforcement learning and reliability-aware Bayesian optimization, described in the two preprints below.
+- Connect solvers through Python/Java APIs and record simulation-to-report workflows. Study reinforcement learning and reliability-aware Bayesian optimization, resulting in a paper accepted to SIGKDD 2027 and an arXiv preprint as co-first author.
 - Participate in photoluminescence, optical/electrical pumping, L-I-V, spectral and beam characterization, ICP process tuning, KLayout mask work, and SEM-based process analysis.
 
 **LN/LT waveguide mode analysis and phase matching** · Shandong University · January 2024–June 2025
@@ -58,11 +58,13 @@ Advised by Prof. Feng Yuan. Used the ZEUS hydrodynamics code to study gas accret
 
 [More projects and tools]({{ '/projects/' | relative_url }})
 
+## Conference Papers
+
+1. L. Wen*, **F. Wu***, J. Yu*, C. Yuan, R. Li, and Z. Zhang. *When Every Simulation Counts: Value-Based Reinforcement Learning for Accelerated Photonics Inverse Design*. **SIGKDD 2027, accepted.** Co-first author. [arXiv:2607.23469](https://arxiv.org/abs/2607.23469)
+
 ## arXiv Preprints
 
-1. L. Wen*, **F. Wu***, J. Yu*, C. Yuan, R. Li, and Z. Zhang. *When Every Simulation Counts: Value-Based Reinforcement Learning for Accelerated Photonics Inverse Design*. arXiv:2607.23469, 2026. Co-first author. [arXiv](https://arxiv.org/abs/2607.23469)
-
-2. J. Yu*, **F. Wu***, L. Wen*, C. Yuan, R. Li, and Z. Zhang. *Reliability-Aware Bayesian Optimization of 1310 nm PCSELs with FDTD Verification*. arXiv:2607.21772, 2026. Co-first author. [arXiv](https://arxiv.org/abs/2607.21772)
+1. J. Yu*, **F. Wu***, L. Wen*, C. Yuan, R. Li, and Z. Zhang. *Reliability-Aware Bayesian Optimization of 1310 nm PCSELs with FDTD Verification*. arXiv:2607.21772, 2026. Co-first author. [arXiv](https://arxiv.org/abs/2607.21772)
 
 ## Journal Articles
 

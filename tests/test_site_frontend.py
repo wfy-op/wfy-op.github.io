@@ -337,7 +337,7 @@ class FrontendContractTests(unittest.TestCase):
         config = read("_config.yml")
         self.assertIn('email            : "fywu2003@gmail.com"', config)
 
-    def test_pcsel_preprints_are_source_linked_and_evidence_bounded(self):
+    def test_pcsel_papers_are_source_linked_and_evidence_bounded(self):
         publications = read("_pages/publications.md")
         pcsel = read("_pages/research-pcsel.md")
         home = read("_pages/about.md")
@@ -353,7 +353,7 @@ class FrontendContractTests(unittest.TestCase):
         self.assertEqual(publications.count("Co-first author"), 2)
         self.assertIn("have not yet been fabricated", publications)
         self.assertIn("not measured laser performance", publications)
-        self.assertIn("2 journal papers + 2 preprints", home)
+        self.assertIn("2 journal papers + 1 conference paper", home)
 
     def test_pcsel_preprint_figures_exist(self):
         for image in (

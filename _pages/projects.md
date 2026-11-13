@@ -13,4 +13,4 @@ author_profile: false
 
 ## Related Research
 
-The [PCSEL research page]({{ '/research/pcsel/' | relative_url }}) records the modeling and validation work behind these tools, including COMSOL-backed DQN search (RLcomsol), earlier RLcode experiments, and the PCSEL Paper Library. My two arXiv preprints are listed on the [publications page]({{ '/publications/' | relative_url }}).
+The [PCSEL research page]({{ '/research/pcsel/' | relative_url }}) records the modeling and validation work behind these tools, including COMSOL-backed DQN search (RLcomsol), earlier RLcode experiments, and the PCSEL Paper Library. My paper accepted to SIGKDD 2027 and the related BO preprint are listed on the [publications page]({{ '/publications/' | relative_url }}).

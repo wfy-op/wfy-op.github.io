@@ -29,14 +29,15 @@ I work on semiconductor photonics, especially PCSEL device modeling, numerical v
 
 ## Research Experience
 
-**PCSEL device research and computational modeling** · CUHK-Shenzhen · August 2025–present
+**PCSEL modeling, inverse design, and characterization** · CUHK-Shenzhen · August 2025–present
 
 I joined the group as a research assistant in August 2025 and began my doctoral studies in September 2026.
 
-- Build GaAs PCSEL models in COMSOL and Lumerical FDTD; analyze band structures, cavity modes, and geometry and epitaxial parameter sweeps.
-- Develop Python coupled-wave calculations and examine mode identity, numerical convergence, and agreement with independent implementations. Organize COMSOL–CWT batch results with consistent parameters, units, diagnostics, and source indexes.
-- Connect solvers through Python/Java APIs and record simulation-to-report workflows. Study reinforcement learning and reliability-aware Bayesian optimization, resulting in a paper accepted to SIGKDD 2027 and an arXiv preprint as co-first author.
-- Participate in photoluminescence, optical/electrical pumping, L-I-V, spectral and beam characterization, ICP process tuning, KLayout mask work, and SEM-based process analysis.
+- I modeled **band-edge modes in 940 and 980 nm GaAs PCSELs**. Using Python and Java to vary lattice period, hole shape, etch depth, and epitaxy in COMSOL and Lumerical FDTD, I tracked how wavelength and cavity quality factor (*Q*) changed at the Γ point. In a reference structure, the highest-*Q* modes had little overlap with the quantum wells. Their fields were concentrated in the substrate or buffer. [Mode profiles and convergence checks]({{ '/research/pcsel/' | relative_url }}#selected-validation)
+- I developed a Python **finite-array coupled-wave solver** to determine where a mode loses optical power. I calculated lateral loss from the flux at the edges and resolved upward and downward radiation. To check these results, I varied the mesh and Fourier cutoff, then used field overlap to match modes on an independent grid. For the modes studied, lateral loss coefficients fell as the aperture grew.
+- To study **current spreading in larger apertures**, I modeled the ITO layer, junction, and substrate return path. I compared continuous and segmented p-contacts at the same mean current density, using assumed sheet and contact resistances to estimate injection uniformity and Joule heating.
+- I am co-first author on two studies of **1310 nm inverse design**. For the paper accepted to SIGKDD 2027, we compared seven deep Q-network configurations across four matched starts, with 83 FDTD evaluations per run. Designs selected by Dueling DQN had 25.8 times the mean simulated *Q* of the initial designs. In our Bayesian optimization preprint, we screened candidates by wavelength, beam divergence, and *Q*-fit reliability, then rebuilt selected designs in fresh FDTD models. [Papers and simulation results]({{ '/publications/' | relative_url }})
+- I built a **photoluminescence setup** and helped measure spectra and beam profiles under optical and electrical pumping, as well as light–current–voltage curves for electrically driven devices. Across fabrication runs for optically pumped devices, I contributed to KLayout mask design and ICP etch tuning. I used SEM images to model how deviations in the etched hole shape affect optical modes.
 
 **LN/LT waveguide mode analysis and phase matching** · Shandong University · January 2024–June 2025
 

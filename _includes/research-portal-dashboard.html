@@ -1,13 +1,15 @@
 {% assign portal = site.data.research_portal %}
 
 <section id="pcsel-portal" class="portal-hero">
-  <p class="profile-hero__eyebrow">Evidence &amp; progress</p>
-  <h2>Reproducible status for the PCSEL program</h2>
-  <p class="portal-hero__lead">The visible HX1 panel is the current solver-credibility focus. Literature, optimization, reproduction, and academic-radar details remain one click away so status stays inspectable without overwhelming the research narrative.</p>
-  <div class="portal-hero__meta">
-    <span>Updated {{ portal.snapshot.updated }}</span>
-    <span>{{ portal.snapshot.scope }}</span>
+  <div class="portal-hero__top">
+    <p class="profile-hero__eyebrow">Evidence &amp; progress</p>
+    <div class="portal-hero__meta">
+      <span>Updated {{ portal.snapshot.updated }}</span>
+      <span>{{ portal.snapshot.scope }}</span>
+    </div>
   </div>
+  <h2>Reproducible status for the PCSEL program</h2>
+  <p class="portal-hero__lead">The HX1 panel highlights the current solver-credibility focus. Supporting literature, optimization, reproduction, and radar records stay one click away below.</p>
 </section>
 
 <section class="portal-kpi-grid" aria-label="PCSEL evidence and progress metrics">

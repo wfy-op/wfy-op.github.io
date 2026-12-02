@@ -1,101 +1,194 @@
 ---
 layout: archive
-title: "CV"
+title: "Curriculum Vitae"
 permalink: /cv/
 author_profile: false
 redirect_from:
   - /resume
 ---
 
-<p class="page-intro">My education, research experience, publications, and selected projects.</p>
+<p class="page-intro">Education, research experience, publications, software, and academic background in semiconductor photonics and computational modeling.</p>
 
-<div class="cv-downloads" aria-label="Download curriculum vitae">
-  <a class="btn btn--primary" href="{{ '/files/Feiyang-Wu-CV-EN.pdf' | relative_url }}" download>English CV (PDF)</a>
-  <a class="btn" href="{{ '/files/Feiyang-Wu-CV-ZH.pdf' | relative_url }}" download lang="zh">中文简历（PDF）</a>
-  <span class="content-updated">Updated November 2026 · 2 pages each</span>
+<div class="doc-split" markdown="1">
+<aside class="doc-rail" markdown="0">
+  <div class="cv-downloads" aria-label="Download curriculum vitae">
+    <p class="doc-rail__label">Download PDF</p>
+    <div class="cv-downloads__actions">
+      <a class="btn btn--primary" href="{{ '/files/Feiyang-Wu-CV-EN.pdf' | relative_url }}" download>English CV</a>
+      <a class="btn" href="{{ '/files/Feiyang-Wu-CV-ZH.pdf' | relative_url }}" download lang="zh">中文简历</a>
+    </div>
+    <span class="content-updated">Updated Nov 2026 · 2 pages each</span>
+  </div>
+
+  <p class="doc-rail__label">Sections</p>
+  <nav class="doc-rail-nav" aria-label="CV sections">
+    <a href="#cv-education">Position &amp; Education</a>
+    <a href="#cv-experience">Research Experience</a>
+    <a href="#cv-publications">Publications &amp; Patent</a>
+    <a href="#cv-software">Software &amp; Resources</a>
+    <a href="#cv-awards">Honors &amp; Awards</a>
+    <a href="#cv-skills">Skills &amp; Community</a>
+  </nav>
+</aside>
+
+<div class="doc-stream" markdown="1">
+<section id="cv-education" class="cv-section cv-section--first" markdown="1">
+## Position &amp; Education
+
+<div class="cv-timeline" markdown="0">
+  <article class="cv-entry">
+    <div class="cv-entry__period">Sep 2026 – Present</div>
+    <div class="cv-entry__body">
+      <h3>Ph.D. Student · Semiconductor Photonics</h3>
+      <p class="cv-entry__org">School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen</p>
+      <p>Supervised by Prof. Zhaoyu Zhang. Research on GaAs PCSEL device modeling, numerical verification, and automated inverse-design workflows.</p>
+    </div>
+  </article>
+
+  <article class="cv-entry">
+    <div class="cv-entry__period">Sep 2021 – Jun 2025</div>
+    <div class="cv-entry__body">
+      <h3>B.Sc. in Physics (Honors)</h3>
+      <p class="cv-entry__org">Taishan College, Shandong University</p>
+      <p>Taishan College honors physics track · GPA: 82.9 / 100.</p>
+    </div>
+  </article>
 </div>
+</section>
 
-## Current Position
-
-**Ph.D. Student**, School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen · September 2026–present. Supervised by Prof. Zhaoyu Zhang.
-
-I work on semiconductor photonics, especially PCSEL device modeling, numerical verification, and automated design workflows.
-
-## Education
-
-**Ph.D. studies**, School of Science and Engineering, The Chinese University of Hong Kong, Shenzhen · September 2026–present.
-
-**B.Sc. in Physics**, Taishan College, Shandong University · September 2021–June 2025. Taishan College honors physics track. GPA: 82.9/100.
-
+<section id="cv-experience" class="cv-section" markdown="1">
 ## Research Experience
 
-**PCSEL modeling, inverse design, and characterization** · CUHK-Shenzhen · August 2025–present
+<div class="cv-timeline" markdown="0">
+  <article class="cv-entry">
+    <div class="cv-entry__period">Aug 2025 – Present</div>
+    <div class="cv-entry__body">
+      <h3>PCSEL Modeling, Inverse Design, and Characterization</h3>
+      <p class="cv-entry__org">CUHK-Shenzhen · Joined as Research Assistant (Aug 2025), Ph.D. Student (Sep 2026)</p>
+      <ul>
+        <li>Modeled <strong>band-edge modes in 940 and 980 nm GaAs PCSELs</strong> using Python and Java APIs in COMSOL and Lumerical FDTD to scan lattice period, hole shape, etch depth, and epitaxy at the &Gamma; point; identified substrate/buffer field leakage in misleading high-<em>Q</em> modes. <a href="{{ '/research/pcsel/' | relative_url }}#selected-validation">Mode profiles &amp; convergence checks</a></li>
+        <li>Developed a Python <strong>finite-array coupled-wave solver</strong> resolving lateral edge flux and vertical upward/downward radiation, validated via mesh/Fourier-cutoff convergence and field-overlap mode matching.</li>
+        <li>Modeled <strong>current spreading in larger apertures</strong> across the ITO layer, junction, and substrate return path to compare continuous versus segmented p-contacts for injection uniformity and Joule heating.</li>
+        <li>Co-first author on two <strong>1310 nm inverse-design studies</strong>: a SIGKDD 2027 accepted paper comparing seven DQN variants across four matched seeds under an 83-call FDTD budget (Dueling DQN achieved 25.8&times; mean simulated <em>Q</em>), and a Bayesian optimization preprint screening candidates by wavelength, beam divergence, and <em>Q</em>-fit reliability. <a href="{{ '/publications/' | relative_url }}">Papers &amp; simulation results</a></li>
+        <li>Built a <strong>photoluminescence setup</strong> and contributed to optical/electrical pumping measurements (L-I-V, spectra, beam profiles), KLayout mask design, ICP etch tuning, and SEM-informed optical mode modeling.</li>
+      </ul>
+    </div>
+  </article>
 
-I joined the group as a research assistant in August 2025 and began my doctoral studies in September 2026.
+  <article class="cv-entry">
+    <div class="cv-entry__period">Jan 2024 – Jun 2025</div>
+    <div class="cv-entry__body">
+      <h3>LN/LT Waveguide Mode Analysis and Phase Matching</h3>
+      <p class="cv-entry__org">Shandong University · Advised by Prof. Lei Wang</p>
+      <p>Built COMSOL models for thin-film lithium niobate and lithium tantalate ridge waveguides; analyzed geometry-dependent effective indices and quasi-phase-matching wavelengths.</p>
+    </div>
+  </article>
 
-- I modeled **band-edge modes in 940 and 980 nm GaAs PCSELs**. Using Python and Java to vary lattice period, hole shape, etch depth, and epitaxy in COMSOL and Lumerical FDTD, I tracked how wavelength and cavity quality factor (*Q*) changed at the Γ point. In a reference structure, the highest-*Q* modes had little overlap with the quantum wells. Their fields were concentrated in the substrate or buffer. [Mode profiles and convergence checks]({{ '/research/pcsel/' | relative_url }}#selected-validation)
-- I developed a Python **finite-array coupled-wave solver** to determine where a mode loses optical power. I calculated lateral loss from the flux at the edges and resolved upward and downward radiation. To check these results, I varied the mesh and Fourier cutoff, then used field overlap to match modes on an independent grid. For the modes studied, lateral loss coefficients fell as the aperture grew.
-- To study **current spreading in larger apertures**, I modeled the ITO layer, junction, and substrate return path. I compared continuous and segmented p-contacts at the same mean current density, using assumed sheet and contact resistances to estimate injection uniformity and Joule heating.
-- I am co-first author on two studies of **1310 nm inverse design**. For the paper accepted to SIGKDD 2027, we compared seven deep Q-network configurations across four matched starts, with 83 FDTD evaluations per run. Designs selected by Dueling DQN had 25.8 times the mean simulated *Q* of the initial designs. In our Bayesian optimization preprint, we screened candidates by wavelength, beam divergence, and *Q*-fit reliability, then rebuilt selected designs in fresh FDTD models. [Papers and simulation results]({{ '/publications/' | relative_url }})
-- I built a **photoluminescence setup** and helped measure spectra and beam profiles under optical and electrical pumping, as well as light–current–voltage curves for electrically driven devices. Across fabrication runs for optically pumped devices, I contributed to KLayout mask design and ICP etch tuning. I used SEM images to model how deviations in the etched hole shape affect optical modes.
+  <article class="cv-entry">
+    <div class="cv-entry__period">Oct 2022 – Oct 2023</div>
+    <div class="cv-entry__body">
+      <h3>Memristor-Based Reservoir Computing</h3>
+      <p class="cv-entry__org">Shandong University · Advised by Prof. Limei Zheng</p>
+      <p>Processed text and speech datasets, implemented MATLAB training workflows, and debugged multimodal recognition and spatio-temporal learning pipelines.</p>
+    </div>
+  </article>
 
-**LN/LT waveguide mode analysis and phase matching** · Shandong University · January 2024–June 2025
+  <article class="cv-entry">
+    <div class="cv-entry__period">Summer 2022</div>
+    <div class="cv-entry__body">
+      <h3>Black-Hole Accretion Simulation</h3>
+      <p class="cv-entry__org">Shanghai Astronomical Observatory, CAS · Advised by Prof. Feng Yuan</p>
+      <p>Used the ZEUS hydrodynamics code to study gas accretion flows.</p>
+    </div>
+  </article>
+</div>
+</section>
 
-Advised by Prof. Lei Wang. Built COMSOL models for thin-film lithium niobate and lithium tantalate ridge waveguides; studied geometry-dependent effective indices and phase-matching wavelengths.
+<section id="cv-publications" class="cv-section" markdown="1">
+## Publications &amp; Patent
 
-**Memristor-based reservoir computing** · Shandong University · October 2022–October 2023
+<div class="cv-pub-list" markdown="0">
+  <article class="cv-pub-item">
+    <span class="cv-pub-item__tag">Conference · 2027</span>
+    <p>L. Wen*, <strong>F. Wu*</strong>, J. Yu*, C. Yuan, R. Li, and Z. Zhang. <em>When Every Simulation Counts: Value-Based Reinforcement Learning for Accelerated Photonics Inverse Design</em>. <strong>SIGKDD 2027 (Accepted)</strong>. Co-first author. <a href="https://arxiv.org/abs/2607.23469">arXiv:2607.23469</a></p>
+  </article>
 
-Advised by Prof. Limei Zheng. Processed text and speech datasets, implemented MATLAB training workflows, and debugged code for multimodal recognition and spatio-temporal learning.
+  <article class="cv-pub-item">
+    <span class="cv-pub-item__tag">Preprint · 2026</span>
+    <p>J. Yu*, <strong>F. Wu*</strong>, L. Wen*, C. Yuan, R. Li, and Z. Zhang. <em>Reliability-Aware Bayesian Optimization of 1310 nm PCSELs with FDTD Verification</em>. arXiv:2607.21772, 2026. Co-first author. <a href="https://arxiv.org/abs/2607.21772">arXiv</a></p>
+  </article>
 
-**Black-hole accretion simulation** · Shanghai Astronomical Observatory, CAS · Summer 2022
+  <article class="cv-pub-item">
+    <span class="cv-pub-item__tag">Journal · 2025</span>
+    <p>F. Nie, H. Fang, J. Wang, L. Zhao, C. Jia, S. Ma, <strong>F. Wu</strong>, et al. <em>An Adaptive Solid-State Synapse with Bi-Directional Relaxation for Multimodal Recognition and Spatio-Temporal Learning</em>. Advanced Materials, 2025, 37(17): 2412006. <a href="https://doi.org/10.1002/adma.202412006">DOI</a></p>
+  </article>
 
-Advised by Prof. Feng Yuan. Used the ZEUS hydrodynamics code to study gas accretion.
+  <article class="cv-pub-item">
+    <span class="cv-pub-item__tag">Journal · 2023</span>
+    <p>F. Nie, J. Wang, H. Fang, S. Ma, <strong>F. Wu</strong>, et al. <em>Ultrathin SrTiO<sub>3</sub>-based oxide memristor with both drift and diffusive dynamics as versatile synaptic emulators for neuromorphic computing</em>. Materials Futures, 2023, 2(3): 035302. <a href="https://doi.org/10.1088/2752-5724/ace3dc">DOI</a></p>
+  </article>
 
-## Selected Software & Learning Resources
+  <article class="cv-pub-item">
+    <span class="cv-pub-item__tag">Patent App. · 2026</span>
+    <p>Z. Zhang, <strong>F. Wu</strong>, S. Mao, and K. He. <em>Semiconductor Laser Automated Design Optimization Method and Storage Medium</em> (<span lang="zh">半导体激光器自动化设计优化方法及存储介质</span>). CN 202610820592.4, accepted by CNIPA on 2026-06-08. Applicant: CUHK-Shenzhen. Status: accepted application, not a granted patent.</p>
+  </article>
+</div>
+</section>
 
-- **PCSEL computational tools:** CWT solvers, COMSOL–CWT batch workflows, and research-agent orchestration with recorded model assumptions and validation status.
-- **NOEL experimental data system:** internal Node.js/Python/SQLite tools for process, experiment, and test records, incremental imports, batch comparisons, and traceable reports.
-- **[PCSELBook & knowledge site](https://pcsel-knowledge-site.pages.dev/):** evolving technical notes and numerical teaching examples. **[Optical Lab](https://optical-lab-feiyang.pages.dev/):** interactive geometric and paraxial optics tools.
+<section id="cv-software" class="cv-section" markdown="1">
+## Selected Software &amp; Learning Resources
 
-[More projects and tools]({{ '/projects/' | relative_url }})
+<div class="cv-compact-grid" markdown="0">
+  <article>
+    <h3>PCSEL computational tools</h3>
+    <p>CWT solvers, COMSOL–CWT batch workflows, and research-agent orchestration with recorded model assumptions and validation status.</p>
+  </article>
+  <article>
+    <h3>NOEL experimental data system</h3>
+    <p>Internal Node.js/Python/SQLite workspace for process, experiment, and test records, incremental imports, batch comparisons, and traceable reports.</p>
+  </article>
+  <article>
+    <h3>Public learning resources</h3>
+    <p><a href="https://pcsel-knowledge-site.pages.dev/">PCSELBook knowledge site</a> (evolving monograph and numerical examples) and <a href="https://optical-lab-feiyang.pages.dev/">Optical Lab</a> (interactive geometric and paraxial optics workbench).</p>
+  </article>
+</div>
 
-## Conference Papers
+<p class="home-section-link"><a href="{{ '/projects/' | relative_url }}">Browse all projects and tools</a></p>
+</section>
 
-1. L. Wen*, **F. Wu***, J. Yu*, C. Yuan, R. Li, and Z. Zhang. *When Every Simulation Counts: Value-Based Reinforcement Learning for Accelerated Photonics Inverse Design*. **SIGKDD 2027, accepted.** Co-first author. [arXiv:2607.23469](https://arxiv.org/abs/2607.23469)
+<section id="cv-awards" class="cv-section" markdown="1">
+## Honors &amp; Awards
 
-## arXiv Preprints
+<dl class="cv-award-list" markdown="0">
+  <div><dt>2024.10</dt><dd><strong>University Third Prize</strong>, Shandong University Academic Award</dd></div>
+  <div><dt>2023.10</dt><dd><strong>University First Prize</strong>, Shandong University Special Award (Research &amp; Innovation)</dd></div>
+  <div><dt>2023.07</dt><dd><strong>National Second Prize</strong>, China Undergraduate Physics Experiment Competition</dd></div>
+  <div><dt>2022.10</dt><dd><strong>National Second Prize</strong>, China Undergraduate Physics Academic Competition (CUPT)</dd></div>
+  <div><dt>2022.07</dt><dd><strong>Regional Second Prize</strong>, CUPT East China Region</dd></div>
+</dl>
+</section>
 
-1. J. Yu*, **F. Wu***, L. Wen*, C. Yuan, R. Li, and Z. Zhang. *Reliability-Aware Bayesian Optimization of 1310 nm PCSELs with FDTD Verification*. arXiv:2607.21772, 2026. Co-first author. [arXiv](https://arxiv.org/abs/2607.21772)
+<section id="cv-skills" class="cv-section" markdown="1">
+## Skills, Community &amp; Languages
 
-## Journal Articles
-
-1. F. Nie, H. Fang, J. Wang, L. Zhao, C. Jia, S. Ma, **F. Wu**, et al. *An Adaptive Solid-State Synapse with Bi-Directional Relaxation for Multimodal Recognition and Spatio-Temporal Learning*. Advanced Materials, 2025, 37(17): 2412006. [DOI: 10.1002/adma.202412006](https://doi.org/10.1002/adma.202412006)
-
-2. F. Nie, J. Wang, H. Fang, S. Ma, **F. Wu**, et al. *Ultrathin SrTiO₃-based oxide memristor with both drift and diffusive dynamics as versatile synaptic emulators for neuromorphic computing*. Materials Futures, 2023, 2(3): 035302. [DOI: 10.1088/2752-5724/ace3dc](https://doi.org/10.1088/2752-5724/ace3dc)
-
-## Patent Application
-
-
-1. Z. Zhang, **F. Wu**, S. Mao, and K. He. *Semiconductor Laser Automated Design Optimization Method and Storage Medium* (半导体激光器自动化设计优化方法及存储介质). CN patent application no. 202610820592.4, application date 2026-06-08; application accepted by CNIPA. Applicant: The Chinese University of Hong Kong, Shenzhen. Status: accepted application, not a granted patent.
-
-
-## Awards
-
-* 2023.07, **National Second Prize**, China Undergraduate Physics Experiment Competition
-* 2022.10, **National Second Prize**, China Undergraduate Physics Academic Competition (CUPT)
-* 2022.07, **Regional Second Prize**, CUPT East China Region
-* 2023.10, **University First Prize**, Shandong University Special Award (Research & Innovation)
-* 2024.10, **University Third Prize**, Shandong University Academic Award
-
-
-## Skills
-
-- **Modeling:** COMSOL, Lumerical FDTD; CWT, FDTD, FEM, PWEM, RCWA; mode analysis, parameter sweeps, and convergence checks.
-- **Programming:** Python, MATLAB, Java APIs; scientific data workflows, solver automation, LaTeX, and Mathematica.
-- **Laboratory:** photoluminescence, optical/electrical pumping, L-I-V and spectral/beam characterization; ICP, KLayout, and SEM analysis.
-
-## Community & Languages
-
-I share [physics notes on Zhihu](https://www.zhihu.com/people/fei-yu-33-8), contribute to the [Taishan Seminar](https://space.bilibili.com/1601830564), and co-founded the Physics Innovation and Competition Alliance at Shandong University.
-
-Chinese (native); English: IELTS 6.5 overall (L: 6.0 / R: 6.5 / W: 6.0 / S: 6.5).
+<dl class="cv-spec-grid" markdown="0">
+  <div>
+    <dt>Modeling</dt>
+    <dd>COMSOL, Lumerical FDTD; CWT, FDTD, FEM, PWEM, RCWA; mode analysis, parameter sweeps, and convergence checks.</dd>
+  </div>
+  <div>
+    <dt>Programming</dt>
+    <dd>Python, MATLAB, Java APIs; scientific data workflows, solver automation, LaTeX, and Mathematica.</dd>
+  </div>
+  <div>
+    <dt>Laboratory</dt>
+    <dd>Photoluminescence, optical/electrical pumping, L-I-V and spectral/beam characterization; ICP, KLayout, and SEM analysis.</dd>
+  </div>
+  <div>
+    <dt>Community &amp; Languages</dt>
+    <dd>Physics notes on <a href="https://www.zhihu.com/people/fei-yu-33-8">Zhihu</a>, contributor to the <a href="https://space.bilibili.com/1601830564">Taishan Seminar</a>, co-founder of the Physics Innovation and Competition Alliance (SDU). Chinese (native); English: IELTS 6.5 (L 6.0 / R 6.5 / W 6.0 / S 6.5).</dd>
+  </div>
+</dl>
+</section>
+</div>
+</div>

@@ -5,7 +5,7 @@ permalink: /research/waveguide/
 author_profile: false
 ---
 
-<p class="research-backlink"><a href="{{ '/research/' | relative_url }}">Back to all research directions</a></p>
+<p class="research-backlink"><a href="{{ '/research/' | relative_url }}">&larr; Back to all research directions</a></p>
 
 <section class="research-section" markdown="1">
 ## Thin-Film LN/LT Waveguide Mode Analysis

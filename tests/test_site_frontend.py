@@ -402,6 +402,58 @@ class FrontendContractTests(unittest.TestCase):
             with self.subTest(term=term):
                 self.assertIn(term, pages)
 
+    def test_custom_head_removes_conflicting_legacy_inline_rules(self):
+        custom_head = read("_includes/head/custom.html")
+        for legacy_token in ("--wfy-ink", "--wfy-accent", ".pcsel-agent-map__item"):
+            with self.subTest(legacy_token=legacy_token):
+                self.assertNotIn(legacy_token, custom_head)
+
+    def test_stylesheet_is_balanced_and_ruby_sass_compatible(self):
+        stylesheet = read("assets/css/wfy-modern.scss")
+        self.assertTrue(stylesheet.startswith("---\n---\n"))
+        self.assertEqual(stylesheet.count("{"), stylesheet.count("}"))
+        for unsupported in ("color-mix(", "@layer ", ":has(", ":is(", ":where("):
+            with self.subTest(unsupported=unsupported):
+                self.assertNotIn(unsupported, stylesheet)
+
+    def test_notes_and_cv_use_unified_structured_layouts(self):
+        notes = read("_pages/year-archive.html")
+        cv = read("_pages/cv.md")
+        scripts = read("_includes/scripts.html")
+
+        self.assertIn('class="note-filter-bar"', notes)
+        self.assertEqual(notes.count('class="zhihu-note-grid"'), 1)
+        self.assertIn('class="cv-timeline"', cv)
+        self.assertIn('class="cv-pub-list"', cv)
+        self.assertIn("/assets/js/site-enhance.js", scripts)
+        self.assertTrue((ROOT / "assets" / "js" / "site-enhance.js").exists())
+
+    def test_split_rail_architecture_is_wired_across_home_and_long_pages(self):
+        home = read("_pages/about.md")
+        pcsel = read("_pages/research-pcsel.md")
+        software = read("_includes/software-list.html")
+        publications = read("_pages/publications.md")
+        cv = read("_pages/cv.md")
+        stylesheet = read("assets/css/wfy-modern.scss")
+
+        for token in ('class="home-split"', 'class="home-rail"', 'class="rail-nav"', 'class="home-stream"'):
+            with self.subTest(home_token=token):
+                self.assertIn(token, home)
+
+        for name, content in (
+            ("pcsel", pcsel),
+            ("software", software),
+            ("publications", publications),
+            ("cv", cv),
+        ):
+            for token in ('class="doc-split"', 'class="doc-rail"', 'class="doc-stream"'):
+                with self.subTest(page=name, token=token):
+                    self.assertIn(token, content)
+
+        for selector in (".home-split", ".home-rail", ".rail-nav", ".doc-split", ".doc-rail", ".doc-rail-nav"):
+            with self.subTest(selector=selector):
+                self.assertIn(selector, stylesheet)
+
 
 if __name__ == "__main__":
     unittest.main()

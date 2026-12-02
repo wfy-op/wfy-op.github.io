@@ -5,19 +5,23 @@ permalink: /research/pcsel/
 author_profile: false
 ---
 
-<p class="research-backlink"><a href="{{ '/research/' | relative_url }}">Back to all research directions</a> · <a href="#pcsel-portal">Open evidence &amp; progress</a></p>
+<div class="doc-split" markdown="1">
+<aside class="doc-rail" markdown="0">
+  <p class="research-backlink"><a href="{{ '/research/' | relative_url }}">&larr; All research</a></p>
+  <p class="doc-rail__label">On this page</p>
+  <nav class="section-index" aria-label="PCSEL page sections">
+    <a href="#pcsel-overview">Overview</a>
+    <a href="#selected-validation">Validation</a>
+    <a href="#research-threads">Research threads</a>
+    <a href="#local-projects">Local projects</a>
+    <a href="#pcsel-portal">Evidence &amp; progress</a>
+    <a href="#pcsel-system">Research system</a>
+    <a href="#next-questions">Next questions</a>
+  </nav>
+</aside>
 
-<nav class="section-index" aria-label="PCSEL page sections">
-  <a href="#pcsel-overview">Overview</a>
-  <a href="#selected-validation">Validation</a>
-  <a href="#research-threads">Research threads</a>
-  <a href="#local-projects">Local projects</a>
-  <a href="#pcsel-portal">Evidence &amp; progress</a>
-  <a href="#pcsel-system">Research system</a>
-  <a href="#next-questions">Next questions</a>
-</nav>
-
-<section id="pcsel-overview" class="research-section" markdown="1">
+<div class="doc-stream" markdown="1">
+<section id="pcsel-overview" class="research-section research-section--first" markdown="1">
 ## Program Overview
 
 <div class="pcsel-program-overview">
@@ -219,9 +223,11 @@ author_profile: false
   </div>
 </section>
 
+<div markdown="0">
 {% include pcsel-project-portfolio.html %}
 
 {% include research-portal-dashboard.html %}
+</div>
 
 <section id="pcsel-system" class="pcsel-agent-panel" markdown="1">
 ## Research System and Public Outputs
@@ -348,3 +354,5 @@ author_profile: false
   </article>
 </div>
 </section>
+</div>
+</div>
